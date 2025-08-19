@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "NU OTE HELPER",
+  "version": "1.0",
+  "description": "Helps fill the NUIS OTE form automatically with a default answer.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://onlineapp.national-u.edu.ph/projectnuis/modules/students/ote/evaluate.php*"
+      ],
+      "js": ["scripts/content.js"]
+    }
+  ]
+}

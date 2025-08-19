@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NU OTE Helper</title>
+    <style>
+        /* Modern & Refreshing Theme */
+        :root {
+            --primary-accent: #4A90E2; /* A fresh, modern blue */
+            --primary-hover: #357ABD;
+            --background-gradient-start: #F7F8FA;
+            --background-gradient-end: #E9EDF2;
+            --text-primary: #333;
+            --text-secondary: #666;
+            --border-color: #DDE2E7;
+            --danger-bg: #FFEBEB;
+            --danger-border: #FFC2C2;
+            --danger-text: #A94442;
+        }
+
+        body {
+            width: 300px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            text-align: center;
+            padding: 16px;
+            background-image: linear-gradient(to bottom, var(--background-gradient-start), var(--background-gradient-end));
+            color: var(--text-primary);
+            user-select: none; /* Prevents text selection */
+        }
+
+        h3 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+            font-weight: 600;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-icon {
+            width: 28px;
+            height: 28px;
+            margin-right: 10px;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            box-sizing: border-box;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        button {
+            cursor: pointer;
+            background-color: var(--primary-accent);
+            color: white;
+            border: none;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: all 0.2s ease-in-out;
+        }
+
+        button:hover {
+            background-color: var(--primary-hover);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+        
+        button#clear-all {
+            background-color: #95A5A6; /* A soft, neutral gray */
+        }
+        
+        button#clear-all:hover {
+             background-color: #7F8C8D;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border-color);
+            margin: 20px 0;
+        }
+
+        #message {
+            color: var(--danger-text);
+            font-size: 14px;
+            padding: 12px;
+            border: 1px solid var(--danger-border);
+            border-radius: 8px;
+            background-color: var(--danger-bg);
+        }
+
+        #disclaimer {
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-top: 20px;
+        }
+        
+        label {
+            font-weight: 500;
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 4px;
+            display: block; /* Ensures it's on its own line */
+        }
+
+    </style>
+</head>
+<body>
+    <h3><img src="../assets/icons/icon48.png" alt="NU Icon" class="header-icon"> OTE HELPER</h3>
+
+    <div id="controls-container">
+        <label for="section-select">Select Section #</label>
+        <select id="section-select">
+            <option value="all">All Sections</option>
+            <option value="section-1">1. Learning Process</option>
+            <option value="section-2">2. Instructional Deliveries</option>
+            <option value="section-3">3. Assessment</option>
+            <option value="section-4">4. Learning Environment</option>
+            <option value="section-5">5. Classroom Management</option>
+            <option value="section-6">6. Teacher Qualities</option>
+        </select>
+
+        <hr>
+
+        <button id="fill-7">Fill with 'Very Great Extent' (7)</button>
+        <button id="fill-6">Fill with 'Great Extent' (6)</button>
+        <button id="fill-5">Fill with 'Satisfactory Extent' (5)</button>
+        <button id="fill-4">Fill with 'Moderate Extent' (4)</button>
+        <button id="fill-3">Fill with 'Small Extent' (3)</button>
+        <button id="fill-2">Fill with 'Very Small Extent' (2)</button>
+        <button id="fill-1">Fill with 'Not at All' (1)</button>
+
+        <hr>
+
+        <button id="clear-all">Clear All Selections</button>
+        <p id="disclaimer">made by @fretz-nu with ❤️</p>
+    </div>
+
+    <div id="message" style="display: none;">
+        Please navigate to the OTE evaluation page to use this tool.
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
